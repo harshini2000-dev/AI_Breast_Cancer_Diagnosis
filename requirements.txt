@@ -1,0 +1,8 @@
+streamlit
+pandas
+scikit-learn
+pypdf
+sentence-transformers
+faiss-cpu
+google-genai
+python-dotenv
