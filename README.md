@@ -1,4 +1,4 @@
-# Breast Cancer Classification and Information Assistant
+# Breast Cancer Classification and Information (RAG) Assistant
 
 A Streamlit app that combines a machine learning classifier with a retrieval-augmented (RAG) question-answering assistant.
 
